@@ -5,4 +5,3 @@ description:
   en: 'Plays a clip you choose while the agent is thinking and working, with a draggable video widget that fades with the sound and a sidebar settings panel.'
   zh: '智能体思考与工作时播放你选的音频，配有随声音淡入淡出的可拖动视频挂件，以及侧栏设置面板。'
 icon: https://raw.githubusercontent.com/GROWL-SNEER/dsh-thinking-sound/main/assets/icon.webp
-5. 提交并直接发 PR
